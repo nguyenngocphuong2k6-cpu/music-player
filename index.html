@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <h2>My Music</h2>
+        <ul>
+          <li><i class="fa-solid fa-house"></i> Home</li>
+          <li><i class="fa-solid fa-magnifying-glass"></i> Search</li>
+          <li><i class="fa-solid fa-heart"></i> Favorites</li>
+        </ul>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <h1>Trending Songs</h1>
+
+        <div class="banner">
+          <div class="banner-text">
+            <h1>Listening is Everything</h1>
+            <p>Discover new music everyday.</p>
+            <button>Explore Now</button>
+          </div>
+        </div>
+
+        <div class="music-list">
+          <div class="card" data-index="0">
+            <img src="images/blinding-lights.jpg" alt="" />
+            <h3>Blinding Lights</h3>
+            <p>The Weeknd</p>
+          </div>
+
+          <div class="card" data-index="1">
+            <img src="images/faded.jpg" alt="" />
+            <h3>Faded</h3>
+            <p>Alan Walker</p>
+          </div>
+
+          <div class="card" data-index="2">
+            <img src="images/golden-hour.jpg" alt="" />
+            <h3>Golden Hour</h3>
+            <p>JVKE</p>
+          </div>
+
+          <div class="card" data-index="3">
+            <img src="images/until-i-found-you.jpg" alt="" />
+            <h3>Until I Found You</h3>
+            <p>Stephen Sanchez</p>
+          </div>
+
+          <div class="card" data-index="4">
+            <img src="images/stay.jpg" alt="" />
+            <h3>Stay</h3>
+            <p>The Kid LAROI & Justin Bieber</p>
+          </div>
+
+          <div class="card" data-index="5">
+            <img src="images/shape-of-you.jpg" alt="" />
+            <h3>Shape of You</h3>
+            <p>Ed Sheeran</p>
+          </div>
+
+          <div class="card" data-index="6">
+            <img src="images/someone-you-loved.jpg" alt="" />
+            <h3>Someone You Loved</h3>
+            <p>Lewis Capaldi</p>
+          </div>
+
+          <div class="card" data-index="7">
+            <img src="images/heat-waves.jpg" alt="" />
+            <h3>Heat Waves</h3>
+            <p>Glass Animals</p>
+          </div>
+
+          <div class="card" data-index="8">
+            <img src="images/night-changes.jpg" alt="" />
+            <h3>Night Changes</h3>
+            <p>One Direction</p>
+          </div>
+
+          <div class="card" data-index="9">
+            <img src="images/perfect.jpg" alt="" />
+            <h3>Perfect</h3>
+            <p>Ed Sheeran</p>
+          </div>
+
+          <div class="card" data-index="10">
+            <img src="images/lovely.jpg" alt="" />
+            <h3>Lovely</h3>
+            <p>Billie Eilish & Khalid</p>
+          </div>
+
+          <div class="card" data-index="11">
+            <img src="images/believer.jpg" alt="" />
+            <h3>Believer</h3>
+            <p>Imagine Dragons</p>
+          </div>
+
+          <div class="card" data-index="12">
+            <img src="images/counting-stars.jpg" alt="" />
+            <h3>Counting Stars</h3>
+            <p>OneRepublic</p>
+          </div>
+
+          <div class="card" data-index="13">
+            <img src="images/as-it-was.jpg" alt="" />
+            <h3>As It Was</h3>
+            <p>Harry Styles</p>
+          </div>
+
+          <div class="card" data-index="14">
+            <img src="images/see-you-again.jpg" alt="" />
+            <h3>See You Again</h3>
+            <p>Wiz Khalifa ft. Charlie Puth</p>
+          </div>
+
+          <div class="card" data-index="15">
+            <img src="images/love-scenario.jpg" alt="" />
+            <h3>Love Scenario</h3>
+            <p>iKON</p>
+          </div>
+
+          <div class="card" data-index="16">
+            <img src="images/blue-bird.jpg" alt="" />
+            <h3>Blue Bird</h3>
+            <p>Ikimono Gakari</p>
+          </div>
+
+          <div class="card" data-index="17">
+            <img src="images/way-back-home.jpg" alt="" />
+            <h3>Way Back Home</h3>
+            <p>SHAUN</p>
+          </div>
+
+          <div class="card" data-index="18">
+            <img src="images/shinunoga-e-wa.jpg" alt="" />
+            <h3>Shinunoga E-Wa</h3>
+            <p>Fujii Kaze</p>
+          </div>
+
+          <div class="card" data-index="19">
+            <img src="images/dynamite.jpg" alt="" />
+            <h3>Dynamite</h3>
+            <p>BTS</p>
+          </div>
+
+          <div class="card" data-index="20">
+            <img src="images/snowman.jpg" alt="" />
+            <h3>Snowman</h3>
+            <p>Sia</p>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Music Player -->
+    <div class="player">
+      <div class="song-info">
+        <img id="cover" src="https://picsum.photos/60" alt="" />
+        <div>
+          <h3 id="song-title">Song Title</h3>
+
+          <p id="artist-name">Artist</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <i id="prev" class="fa-solid fa-backward"></i>
+        <i id="play" class="fa-solid fa-play"></i>
+        <i id="next" class="fa-solid fa-forward"></i>
+      </div>
+
+      <div class="progress-container">
+        <div class="progress"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
